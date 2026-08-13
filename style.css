@@ -1,0 +1,127 @@
+.header, .container {
+    display: flex;
+    justify-content: center;
+     margin-top: 15px;
+}
+h1 {
+    font-size: 80px;
+background: linear-gradient(
+to right,
+#FFE082,
+#FFB74D,
+#FF8A65,
+#F06292
+);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text ;
+     font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+.inputField {
+    padding: 10px;
+    width:40%;
+    border:none;
+    background: rgba(255,255,255,.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.25);
+      font-size: 20px;
+     font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+   
+}
+
+
+.btn {
+    padding: 20px;
+    background: #3b241c;
+    color: white;
+    border: none;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 5px;
+}
+.btn:hover {
+    background: #5c4033;
+}
+body {
+   
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    background-position: center top;
+    background-color:  #3b241c;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.35)), url(https://images.unsplash.com/photo-1540921002383-b2a7ff6a716d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+}
+
+.toDoAdded {
+    background: #f8f5f2;
+    color: #3b241c;
+    list-style-type: none;
+    width: 42%;
+    margin: 15px auto;
+    padding: 18px 25px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    border-left: 5px solid #5c4033;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.25);
+    box-sizing: border-box;
+}
+
+.toDoContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 0;
+    margin-left: 0;
+    padding: 20px;
+}
+
+ .toDoCompleted {
+    background: #d8d0c8;
+    color: #5c4033;
+    text-decoration: line-through;
+    opacity: .55;
+}
+
+
+@media all and (max-width: 500px) {
+
+    h1 {
+        font-size: 20px;
+    }
+}
+@media all and (max-width: 800px) {
+    h1 {
+        font-size: 30px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .container {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .inputField {
+        width: 75%;
+        font-size: 16px;
+    }
+
+    .btn {
+        width: 50px;
+        height: 50px;
+    }
+
+    .toDoAdded {
+        width: 80%;
+        font-size: 18px;
+    }
+}
